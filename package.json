@@ -1,5 +1,8 @@
 {
   "type": "module",
+  "imports":{
+    "#redis": "./redis.js"
+  },
   "dependencies": {
     "redis": "^6.4.0"
   }
