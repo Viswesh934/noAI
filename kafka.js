@@ -1,6 +1,8 @@
-import {kafka} from 'kafkajs'
+import {Kafka} from 'kafkajs'
 
-export const kafka= new Kafka({
+const kafka= new Kafka({
     clientId: 'notification-system',
     brokers: ["localhost:9092"]
 })
+
+export default kafka

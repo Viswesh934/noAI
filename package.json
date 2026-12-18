@@ -1,9 +1,11 @@
 {
   "type": "module",
-  "imports":{
-    "#redis": "./redis.js"
+  "imports": {
+    "#redis": "./redis.js",
+    "#kafka": "./kafka.js"
   },
   "dependencies": {
+    "kafkajs": "^2.2.4",
     "redis": "^6.4.0"
   }
 }
